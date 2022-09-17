@@ -1,6 +1,6 @@
-### Hello Minecraft! Launcher
+# Hello Minecraft! Launcher
 
-### UltimMC Launcher
+# UltimMC Launcher
 
 ## Download
 https://github.com/UltimMC
