@@ -4,6 +4,6 @@
 * [[Launcher]]
   * [[Hello Minecraft! Launcher|Launcher#hello-minecraft-launcher]]
   * [[MultiMC Launcher|Launcher#multimc-launcher]]
-  * [[UltimMC Launcher|Launcher#ultimc-launcher]]
+  * [[UltimMC Launcher|Launcher#ultimmc-launcher]]
 * [[Server]]
   * [[Join Hills Server|Server#join-hills-server]]
