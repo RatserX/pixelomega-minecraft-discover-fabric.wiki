@@ -153,4 +153,5 @@ This is a "cracked" version of a popular Minecraft launcher that lets you play t
 
 ![](https://github.com/RatserX/pixelomega-minecraft-discover-fabric/raw/main/hills/ultimmc/UltimMC-2.png)
 
-10. Follow steps 13 to 21 from [[MultiMC Launcher|Launcher#multimc-launcher]].
+10. Follow steps 13 to 20 from [[MultiMC Launcher|Launcher#multimc-launcher]].
+11. Move on to the instructions on how to join the [[Server|Server]].
