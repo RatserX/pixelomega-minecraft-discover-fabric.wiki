@@ -4,7 +4,7 @@ The following wiki indicates the steps necessary to start playing on the PixelOm
 
 Before you start playing, you need to setup a [[Launcher|Launcher]].
 
-If you have already done this step you can skip directly to the steps on how to join the [[Server|Server]].
+If you have already done this step you can skip directly to the instructions on how to join the [[Server|Server]].
 
 # Requirements
 
