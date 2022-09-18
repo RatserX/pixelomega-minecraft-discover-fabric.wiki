@@ -20,11 +20,11 @@ Notice: changelogs are written in Chinese.
 
 ![](https://github.com/RatserX/pixelomega-minecraft-discover-fabric/raw/main/hills/hmcl/HMCL-1.png)
 
-5. Click the "Offline" button on the left sidebar (Click on "Mojang" or "Microsoft Account" if you have a premium account).
+5. Click the "Offline" button on the left sidebar (Click the "Mojang" or "Microsoft Account" button if you have a premium account).
 
 ![](https://github.com/RatserX/pixelomega-minecraft-discover-fabric/raw/main/hills/hmcl/HMCL-2.png)
 
-6. Enter your desired account name on the "Username" field.
+6. Enter the desired account name on the "Username" field.
 7. Click the "Login" button on the bottom side.
 
 ![](https://github.com/RatserX/pixelomega-minecraft-discover-fabric/raw/main/hills/hmcl/HMCL-3.png)
@@ -80,13 +80,55 @@ MultiMC is an alternative launcher for Minecraft. It allows you to have multiple
 3. Run the MultiMC.exe file inside the unpacked directory.
 4. Select the desired "Language" file from the list.
 5. Click the "Next" button on the bottom side.
+
+![](https://github.com/RatserX/pixelomega-minecraft-discover-fabric/raw/main/hills/multimc/MultiMC-1.png)
+
 6. Select the desired "Java" version from the list (Do not choose any version that starts with 1.8.0).
-7. Check or uncheck the "Enable Analytics" option on the bottom side.
-8. Click the "Finish" button on the bottom side.
-9. Click the "Add Instance" button on the top-left side.
-10. Click the "Import from zip" button on the left sidebar.
-11. Enter the following URL on the "Import from zip" field: http://150.136.135.158:181/hills/multimc/instance.zip
-12. Click the "OK" button on the bottom side.
+7. Click the "Next" button on the bottom side.
+
+![](https://github.com/RatserX/pixelomega-minecraft-discover-fabric/raw/main/hills/multimc/MultiMC-2.png)
+
+8. Check or uncheck the "Enable Analytics" option on the bottom side.
+9. Click the "Finish" button on the bottom side.
+
+![](https://github.com/RatserX/pixelomega-minecraft-discover-fabric/raw/main/hills/multimc/MultiMC-3.png)
+
+10. Click the "Profiles" button on the top-right side.
+11. Click the "Manage Accounts" button on the dropdown list.
+
+![](https://github.com/RatserX/pixelomega-minecraft-discover-fabric/raw/main/hills/multimc/MultiMC-4.png)
+
+12. Click the "Add Microsoft" or "Add Mojang" button on the right sidebar.
+
+![](https://github.com/RatserX/pixelomega-minecraft-discover-fabric/raw/main/hills/multimc/MultiMC-5.png)
+
+13. Click on "Close" button on the bottom side.
+
+![](https://github.com/RatserX/pixelomega-minecraft-discover-fabric/raw/main/hills/multimc/MultiMC-6.png)
+
+14. Click the "Add Instance" button on the top-left side.
+
+![](https://github.com/RatserX/pixelomega-minecraft-discover-fabric/raw/main/hills/multimc/MultiMC-7.png)
+
+15. Enter the desired instance name on the "Name" field.
+
+![](https://github.com/RatserX/pixelomega-minecraft-discover-fabric/raw/main/hills/multimc/MultiMC-8.png)
+
+16. Click the "Import from zip" button on the left sidebar.
+17. Enter the following URL on the "Import from zip" field: http://150.136.135.158:181/hills/multimc/instance.zip
+18. Click the "OK" button on the bottom side.
+
+![](https://github.com/RatserX/pixelomega-minecraft-discover-fabric/raw/main/hills/multimc/MultiMC-9.png)
+
+19. Wait until the application finishes downloading the files.
+
+![](https://github.com/RatserX/pixelomega-minecraft-discover-fabric/raw/main/hills/multimc/MultiMC-10.png)
+
+20. Double-click the icon on the downloaded instance.
+
+![](https://github.com/RatserX/pixelomega-minecraft-discover-fabric/raw/main/hills/multimc/MultiMC-11.png)
+
+21. Move on to the instructions on how to join the [[Server|Server]].
 
 # UltimMC Launcher
 
@@ -99,4 +141,16 @@ This is a "cracked" version of a popular Minecraft launcher that lets you play t
 1. Download the .tar.gz or .zip file from the [main](https://nightly.link/UltimMC/Launcher/workflows/main/develop) page.
 2. Unpack the downloaded file.
 3. Run the UltimMC.exe file inside the unpacked directory.
-4. Follow the steps from [[MultiMC Launcher|Launcher#multimc-launcher]], starting from step 4.
+4. Follow steps 4 to 11 from [[MultiMC Launcher|Launcher#multimc-launcher]].
+5. Click the "Add Account" button on the right sidebar.
+
+![](https://github.com/RatserX/pixelomega-minecraft-discover-fabric/raw/main/hills/ultimmc/UltimMC-1.png)
+
+6. Enter the desired account name on the "Email" field.
+7. Enter any value on the "Password" field.
+8. Click the "Local" button on the radio button list.
+9. Click the "OK" button on the bottom side.
+
+![](https://github.com/RatserX/pixelomega-minecraft-discover-fabric/raw/main/hills/ultimmc/UltimMC-2.png)
+
+10. Follow steps 13 to 21 from [[MultiMC Launcher|Launcher#multimc-launcher]].
