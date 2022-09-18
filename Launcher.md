@@ -1,3 +1,8 @@
+The general recommendation is to use one of these launchers to play:
+* For cracked accounts use [[HMCL|Launcher#hmcl]].
+* For both cracked and premium accounts use [[MultiMC Launcher|Launcher#multimc-launcher]].
+* For cracked accounts use [[UltimMC Launcher|Launcher#ultimc-launcher]].
+
 # HMCL
 
 ### Description
@@ -8,7 +13,7 @@ Notice: changelogs are written in Chinese.
 
 ### Steps
 
-1. Download the .exe or .jar from the [Github Releases](https://github.com/huanghongxun/HMCL/releases/tag/v3.5.3.222) page.
+1. Download the .exe or .jar from its [Github Releases](https://github.com/huanghongxun/HMCL/releases/tag/v3.5.3.222) page.
 2. Run the downloaded file.
 3. Click the "No Accounts" button on the left sidebar.
 
@@ -73,5 +78,10 @@ Same as [[UltimMC Launcher|Launcher#ultimmc-launcher]].
 
 # UltimMC Launcher
 
-## Download
-https://github.com/UltimMC
+### Description
+
+This is a "cracked" version of a popular Minecraft launcher that lets you play the game without a Mojang account.
+
+### Steps
+
+1. Download the .zip file from the [main](https://nightly.link/UltimMC/Launcher/workflows/main/develop) page.
