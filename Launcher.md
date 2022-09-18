@@ -65,7 +65,7 @@ Notice: changelogs are written in Chinese.
 
 ![](/RatserX/pixelomega-minecraft-discover-fabric/raw/main/hills/hmcl/HMCL-12.png)
 
-17. Move on to the instructions on how to join the [[Server|Server]].
+17. Move on to the next page to find out how to join the [[Server|Server]].
 
 # MultiMC Launcher
 
@@ -128,7 +128,7 @@ MultiMC is an alternative launcher for Minecraft. It allows you to have multiple
 
 ![](/RatserX/pixelomega-minecraft-discover-fabric/raw/main/hills/multimc/MultiMC-11.png)
 
-21. Move on to the instructions on how to join the [[Server|Server]].
+21. Move on to the next page to find out how to join the [[Server|Server]].
 
 # UltimMC Launcher
 
@@ -154,4 +154,4 @@ This is a "cracked" version of a popular Minecraft launcher that lets you play t
 ![](/RatserX/pixelomega-minecraft-discover-fabric/raw/main/hills/ultimmc/UltimMC-2.png)
 
 10. Follow steps 13 to 20 from [[MultiMC Launcher|Launcher#multimc-launcher]].
-11. Move on to the instructions on how to join the [[Server|Server]].
+11. Move on to the next page to find out how to join the [[Server|Server]].
