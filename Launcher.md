@@ -13,7 +13,7 @@ Notice: changelogs are written in Chinese.
 
 ### Steps
 
-1. Download the .exe or .jar from its [GitHub Releases](/huanghongxun/HMCL/releases/tag/v3.5.3.222) page.
+1. Download the .exe or .jar from its [GitHub Releases](/huanghongxun/HMCL/releases) page.
 2. Put the downloaded file on an empty directory since it is going to create multiple files its current location.
 3. Run the hmcl-dev-X.X.X.XXX.exe or hmcl-dev-X.X.X.XXX.jar file.
 4. Click the "No Accounts" button on the left sidebar.
