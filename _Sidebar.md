@@ -1,6 +1,6 @@
 * [[Home]]
-  * [Getting Started](/#getting-started)
-  * [Requirements](/#requirements)
+  * [Getting Started](wiki#getting-started)
+  * [Requirements](/RatserX/pixelomega-minecraft-discover-fabric/wiki#requirements)
   * [[Getting Started|Home#getting-started]]
   * [[Requirements|Home#requirements]]
 * [[Launcher]]
