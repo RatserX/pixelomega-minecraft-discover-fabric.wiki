@@ -1,5 +1,7 @@
 # Hello Minecraft! Launcher
 
+# MultiMC Launcher
+
 # UltimMC Launcher
 
 ## Download
