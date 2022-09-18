@@ -1,5 +1,6 @@
 * [[Home]]
-  * [Headers](#getting-started)
+  * [Getting Started](#getting-started)
+  * [Requirements](#requirements)
   * [[Getting Started|Home#getting-started]]
   * [[Requirements|Home#requirements]]
 * [[Launcher]]
