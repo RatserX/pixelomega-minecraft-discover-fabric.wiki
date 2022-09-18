@@ -1,4 +1,4 @@
-The following wiki indicates the instructions necessary to start playing on the PixelOmega Minecraft Server.
+The following wiki indicates the instructions necessary to start playing on the PixelOmega Minecraft Servers.
 
 # Getting Started
 
