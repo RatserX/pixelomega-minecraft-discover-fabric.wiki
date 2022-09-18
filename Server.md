@@ -1,5 +1,5 @@
 You can choose to play on a variety of servers:
-* For private use, join the [[Hills Server|Launcher#hills-server]].
+* For private use, join the [[Hills Server|Server#hills-server]].
 
 # Hills Server
 
@@ -11,6 +11,6 @@ You can choose to play on a variety of servers:
 
 ### Map
 
-This server makes use of [squaremap](https://github.com/jpenilla/squaremap) to generate a live map of the server.
+This server makes use of [squaremap](/jpenilla/squaremap) to generate a live map of the server.
 
 You can access it through here: [Live world map viewer](http://150.136.135.158:182/hills/)
