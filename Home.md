@@ -8,4 +8,4 @@ If you have already done this step you can skip directly to the instructions on 
 
 # Requirements
 
-* [Java 18](https://www.oracle.com/java/technologies/downloads/#jdk18-windows)
+* [Java SE Development Kit 18](https://www.oracle.com/java/technologies/downloads/#jdk18-windows) ([Why not JRE?](https://www.marcobehler.com/guides/a-guide-to-java-versions-and-features))
