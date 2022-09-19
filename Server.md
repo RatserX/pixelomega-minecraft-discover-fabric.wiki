@@ -9,6 +9,10 @@ You can choose to play on a variety of servers:
 
 * Server Address: 150.136.164.95:25565
 
+* Notes:
+  * Private server.
+  * Ask the owner for permission to join.
+
 ### Map
 
 This server makes use of [squaremap](/jpenilla/squaremap) to generate a live map of the server.
