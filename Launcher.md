@@ -1,7 +1,7 @@
 The general recommendation is to use one of these launchers to play:
-* If you do not have a Minecraft account use [[HMCL|Launcher#hmcl]].
-* If you do have a Minecraft account use [[MultiMC Launcher|Launcher#multimc-launcher]].
-* If you do not have a Minecraft account use [[UltimMC Launcher|Launcher#ultimmc-launcher]].
+* If you do not have a Minecraft account, use [[HMCL|Launcher#hmcl]].
+* If you do have a Minecraft account, use [[MultiMC Launcher|Launcher#multimc-launcher]].
+* If you do not have a Minecraft account, use [[UltimMC Launcher|Launcher#ultimmc-launcher]].
 
 # HMCL
 
@@ -45,7 +45,8 @@ Notice: changelogs are written in Chinese.
 
 ![](/RatserX/pixelomega-minecraft-discover-fabric/raw/main/hills/hmcl/HMCL-7.png)
 
-12. Enter the following URL on the "Please enter your modpack URL" field: http://150.136.135.158:181/hills/hmcl/server-manifest.json
+12. Enter the following URL on the "Please enter your modpack URL" field:
+    * For Hills Server: http://150.136.135.158:181/hills/hmcl/server-manifest.json
 
 ![](/RatserX/pixelomega-minecraft-discover-fabric/raw/main/hills/hmcl/HMCL-8.png)
 
@@ -115,7 +116,8 @@ MultiMC is an alternative launcher for Minecraft. It allows you to have multiple
 ![](/RatserX/pixelomega-minecraft-discover-fabric/raw/main/hills/multimc/MultiMC-8.png)
 
 16. Click the "Import from zip" button on the left sidebar.
-17. Enter the following URL on the "Import from zip" field: http://150.136.135.158:181/hills/multimc/instance.zip
+17. Enter the following URL on the "Import from zip" field:
+    * For Hills Server: http://150.136.135.158:181/hills/multimc/instance.zip
 18. Click the "OK" button on the bottom side.
 
 ![](/RatserX/pixelomega-minecraft-discover-fabric/raw/main/hills/multimc/MultiMC-9.png)
