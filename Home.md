@@ -6,7 +6,7 @@ For Manguitos and people that can only read spanish [click here](https://github-
 
 Before you start playing, you need to setup a [[Launcher|Launcher]].
 
-If you have already done this, you can skip it to find out how to join a [[Server|Server]].
+If you have already done this, you can skip to the page about how to join a [[Server|Server]].
 
 # Requirements
 
