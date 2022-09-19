@@ -1,7 +1,7 @@
 The general recommendation is to use one of these launchers to play:
-* For cracked accounts use [[HMCL|Launcher#hmcl]].
-* For premium accounts use [[MultiMC Launcher|Launcher#multimc-launcher]].
-* For cracked accounts use [[UltimMC Launcher|Launcher#ultimmc-launcher]].
+* If you do not have a Minecraft account use [[HMCL|Launcher#hmcl]].
+* If you do have a Minecraft account use [[MultiMC Launcher|Launcher#multimc-launcher]].
+* If you do not have a Minecraft account use [[UltimMC Launcher|Launcher#ultimmc-launcher]].
 
 # HMCL
 
