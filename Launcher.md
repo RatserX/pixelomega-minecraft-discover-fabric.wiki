@@ -20,7 +20,7 @@ Notice: changelogs are written in Chinese.
 
 ![](/RatserX/pixelomega-minecraft-discover-fabric/raw/main/hills/hmcl/HMCL-1.png)
 
-5. Click the "Offline" button on the left sidebar (Click the "Mojang" or "Microsoft Account" button if you have a premium account).
+5. Click the "Offline" button on the left sidebar (Click the "Mojang" or "Microsoft Account" button if you have a Minecraft account).
 
 ![](/RatserX/pixelomega-minecraft-discover-fabric/raw/main/hills/hmcl/HMCL-2.png)
 
